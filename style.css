@@ -1,0 +1,42 @@
+:root{--vinho:#4e1c29;--rosa:#a84355;--claro:#e9b9bd;--blush:#fbefee;--papel:#fffaf9}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:300 17px/1.7 Mulish,sans-serif;color:var(--vinho);background:var(--blush)}
+h1,h2,h3{font-family:'Bodoni Moda',Didot,serif;font-weight:400;line-height:1.2}
+h2{font-size:2.3rem;color:var(--rosa);margin-bottom:24px}
+img{max-width:100%}
+a{color:var(--rosa)}
+header{background:var(--papel);text-align:center;padding:48px 20px}
+header img{width:min(280px,70vw)}
+header h1{font-size:clamp(2rem,8vw,4rem);color:var(--rosa);letter-spacing:.12em;border-top:1px solid var(--claro);max-width:720px;margin:24px auto 0;padding-top:16px}
+nav{position:sticky;top:0;z-index:2;background:var(--vinho);display:flex;gap:24px;justify-content:safe center;white-space:nowrap;overflow-x:auto;padding:12px 20px}
+nav a{color:var(--blush);text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{max-width:1100px;margin:auto;padding:64px 20px;scroll-margin-top:50px;border-bottom:1px solid var(--claro)}
+.sobre{font-size:1.15rem;max-width:68ch;white-space:pre-line}
+.faixa{display:flex;align-items:center;gap:8px}
+.trilho{flex:1;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+@media(max-width:760px){.trilho{grid-auto-columns:82%}.seta{display:none}}
+.card{scroll-snap-align:start;background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.card img,.sem{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--papel);border:1px solid var(--claro)}
+.sem{display:grid;place-items:center;font:1.3rem 'Bodoni Moda',serif;color:var(--rosa);padding:12px;text-align:center}
+.card h3{margin-top:12px}
+.seta{background:none;border:0;font-size:2.4rem;color:var(--rosa);cursor:pointer}
+.linha{padding:16px 0;border-top:1px solid var(--claro)}
+.vazio{opacity:.75}
+dialog{margin:auto;width:min(820px,94vw);max-height:92vh;border:0;padding:28px;background:var(--papel);color:var(--vinho)}
+dialog::backdrop{background:rgba(40,10,18,.8)}
+dialog img{display:block;margin:0 auto 20px;max-height:65vh}
+dialog p{white-space:pre-line;margin:12px 0}
+dialog iframe{width:100%;aspect-ratio:16/9;border:0}
+blockquote{border-left:2px solid var(--rosa);padding-left:16px;font:italic 1.15rem 'Bodoni Moda',serif;white-space:pre-line}
+.btn{background:var(--vinho);color:var(--blush);border:1px solid var(--vinho);padding:9px 18px;font:600 .9rem Mulish,sans-serif;cursor:pointer}
+.btn.sec{background:none;color:var(--vinho)}
+input,select,textarea{width:100%;font:inherit;padding:9px;border:1px solid var(--claro);background:var(--papel);color:var(--vinho);margin:4px 0 14px}
+textarea{min-height:100px}
+.item{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--claro)}
+.item span{flex:1}
+footer{text-align:center;padding:32px}
+footer button{background:none;border:0;color:var(--rosa);font:inherit;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--rosa);outline-offset:3px}
